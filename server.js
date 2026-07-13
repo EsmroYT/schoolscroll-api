@@ -69,7 +69,7 @@ app.post('/upload', upload.single('video'), async (req, res) => {
       mime: req.file.mimetype || 'video/mp4'
     });
 
-    const downloadUrl = 'https://f000.backblazeb2.com/file/' + B2_BUCKET_NAME + '/' + fileName;
+    const downloadUrl = 'https://f005.backblazeb2.com/file/' + B2_BUCKET_NAME + '/' + fileName;
 
     res.json({ success: true, url: downloadUrl, fileName });
 
